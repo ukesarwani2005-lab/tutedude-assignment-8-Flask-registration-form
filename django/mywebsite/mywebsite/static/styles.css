@@ -1,0 +1,10 @@
+ @import url('https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap');
+
+ html {
+
+    font-family: "Mozilla Text", sans-serif;
+
+ }
+ body{
+    margin: 0;
+ }

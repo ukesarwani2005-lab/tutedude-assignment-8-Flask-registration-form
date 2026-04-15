@@ -1,0 +1,2 @@
+python -u "c:\Users\ukesa\OneDrive\Desktop\tutedude python\a2.py"
+neifh

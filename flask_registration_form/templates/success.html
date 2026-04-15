@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Success!</title>
+    <style>
+        body { font-family: Arial; text-align: center; }
+        ul { list-style: none; padding: 0; }
+        li { background: #f0f0f0; margin: 8px auto; padding: 10px; width: 400px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>🎉 Registration Successful!</h1>
+    <h2>Welcome, <strong>{{ name }}</strong>!</h2>
+    
+    <h3>All Registered Users:</h3>
+    <ul>
+        {% for user in users %}
+            <li>{{ user.full_name }} &nbsp;&nbsp;→&nbsp;&nbsp; {{ user.email }}</li>
+        {% endfor %}
+    </ul>
+    
+    <br>
+    <a href="/">Register Another User</a>
+</body>
+</html>
